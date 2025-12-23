@@ -1,0 +1,8 @@
+
+{
+  "name": "Bhojpuri Dost",
+  "description": "एक आवाज़-आधारित AI सहायक जो आपके नाम से आपको बुलाता है और भोजपुरी में मज़ेदार बातें करता है।",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
